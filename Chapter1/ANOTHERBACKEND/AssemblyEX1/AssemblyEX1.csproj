@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AssemblyX">
+      <HintPath>..\EXTERNAL_DLLS\AssemblyX.dll</HintPath>
+    </Reference>
+    <Reference Include="AssemblyZ">
+      <HintPath>..\EXTERNAL_DLLS\AssemblyZ.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+  <!--
+  This project is delivered WITHOUT binary references so the reader performs
+  the didactic stage described in the V5 document manually:
+
+  1. Build BACKENDAPPLICATION.
+  2. Copy AssemblyX.dll and AssemblyZ.dll to ..\EXTERNAL_DLLS.
+  3. Add both DLLs as references from Visual Studio.
+
+  The AssemblyEX1.csproj.AFTER_REFERENCES.txt file shows the expected result.
+  -->
+</Project>

@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/01_Design_Foundations/">
+    <Project Path="01_Design_Foundations/CSOOP26_043_Delegates/CSOOP26_043_Delegates.csproj" />
+    <Project Path="01_Design_Foundations/CSOOP26_046_GRASP_HighCohesion/CSOOP26_046_GRASP_HighCohesion.csproj" />
+    <Project Path="01_Design_Foundations/CSOOP26_047_GRASP_LowCoupling/CSOOP26_047_GRASP_LowCoupling.csproj" />
+    <Project Path="01_Design_Foundations/CSOOP26_048_GRASP_ProtectedVariations/CSOOP26_048_GRASP_ProtectedVariations.csproj" />
+  </Folder>
+  <Folder Name="/02_SOLID_Principles/">
+    <Project Path="02_SOLID_Principles/CSOOP26_059_SOLID_SingleResponsibility/CSOOP26_059_SOLID_SingleResponsibility.csproj" />
+    <Project Path="02_SOLID_Principles/CSOOP26_060_SOLID_OpenClosed/CSOOP26_060_SOLID_OpenClosed.csproj" />
+    <Project Path="02_SOLID_Principles/CSOOP26_061_SOLID_LiskovSubstitution/CSOOP26_061_SOLID_LiskovSubstitution.csproj" />
+    <Project Path="02_SOLID_Principles/CSOOP26_062_SOLID_InterfaceSegregation/CSOOP26_062_SOLID_InterfaceSegregation.csproj" />
+    <Project Path="02_SOLID_Principles/CSOOP26_045_DIP/CSOOP26_045_DIP.csproj" />
+  </Folder>
+</Solution>

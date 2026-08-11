@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/03_DI_And_Composition/">
+    <Project Path="03_DI_And_Composition/CSOOP26_064_DI_InjectionMethods/CSOOP26_064_DI_InjectionMethods.csproj" />
+    <Project Path="03_DI_And_Composition/CSOOP26_065_DI_CompositionRoot/CSOOP26_065_DI_CompositionRoot.csproj" />
+    <Project Path="03_DI_And_Composition/CSOOP26_066_CompositionOverInheritance/CSOOP26_066_CompositionOverInheritance.csproj" />
+  </Folder>
+  <Folder Name="/04_DEFY_Challenges/">
+    <Project Path="04_DEFY_Challenges/DEFY_AgesBetweenLINQ/DEFY_AgesBetweenLINQ.csproj" />
+    <Project Path="04_DEFY_Challenges/DEFY_DivisibleByNoModulus/DEFY_DivisibleByNoModulus.csproj" />
+    <Project Path="04_DEFY_Challenges/DEFY_IDisposableDoneRight/DEFY_IDisposableDoneRight.csproj" />
+    <Project Path="04_DEFY_Challenges/DEFY_ListMerge/DEFY_ListMerge.csproj" />
+    <Project Path="04_DEFY_Challenges/DEFY_SizeOfNodeLatestChild/DEFY_SizeOfNodeLatestChild.csproj" />
+    <Project Path="04_DEFY_Challenges/DEFY_StringMagicTricks/DEFY_StringMagicTricks.csproj" />
+  </Folder>
+</Solution>

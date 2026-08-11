@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AssemblyX/AssemblyX.csproj" />
+  <Project Path="AssemblyZ/AssemblyZ.csproj" />
+</Solution>

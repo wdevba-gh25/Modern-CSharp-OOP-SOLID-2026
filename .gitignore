@@ -1,0 +1,13 @@
+# Visual Studio / MSBuild generated files
+**/.vs/
+**/bin/
+**/obj/
+**/.build/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# OS-generated files
+.DS_Store
+Thumbs.db
