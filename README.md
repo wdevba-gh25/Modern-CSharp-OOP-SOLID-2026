@@ -2,6 +2,10 @@
 
 This repository contains the Visual Studio 2026 laboratories, diagrams, and manual for **Modern C# & Object Oriented Programming 2026**.
 
+**Author: Walter B.**
+
+This material reflects a practical, progressive approach to learning modern C# and object-oriented programming through explanation, visual reasoning, compiler feedback, and executable Visual Studio laboratories.
+
 The material is intentionally organized as a progressive learning path. Each chapter builds on concepts and visual conventions introduced earlier.
 
 ## 1. Download and extract the repository
@@ -28,8 +32,10 @@ When manually adding DLL references, always verify that the assemblies were buil
 
 ## Manual
 
+The manual is the primary learning narrative; the Visual Studio solutions and diagrams are its practical companion material.
+
 ```text
-docs\manual\Modern CSharp and Object Oriented Programming 2026.docx
+docs\manual\Modern CSharp and Object Oriented Programming 2026.pdf
 ```
 
 The diagrams used by the manual are stored in:
@@ -117,3 +123,7 @@ Do not mix DLLs produced by different chapters even though the assembly filename
 5. Build or run the example in Visual Studio.
 6. Read the compiler result or runtime result.
 7. Infer the rule and continue with the next case.
+
+## About the author
+
+**Walter B.** — Software engineer with applied experience in Microsoft .NET technologies and modern software design.
